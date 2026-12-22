@@ -5,7 +5,7 @@
 Compare **11 routing protocols** including original (VBF, DBR, Flooding), energy-aware variants (EDBR, EDBRv2, EVBF, EVBFv2), and **SNR+Energy-aware variants** (EDBRv3, EDBRv4, EVBFv3, EVBFv4) with automated parameter sweeping, real-time visualization, and network lifetime analytics.
 
 **Author:** Eng. Ahmed Amin  
-**LinkedIn:** [linkedin.com/in/amnlab](https://www.linkedin.com/in/amnlab/)  
+**LinkedIn:** [linkedin.com/in/amnxlab](https://www.linkedin.com/in/amnxlab/)  
 **GitHub:** [github.com/amnxlab](https://github.com/amnxlab)
 
 ---
